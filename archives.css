@@ -1,0 +1,31 @@
+.collection .banner{padding-block:clamp(8.5rem,11vw,11rem) clamp(2.9rem,4vw,4.5rem)}
+.earlier-talks .banner:before{background-position:center,center,right 28%}
+.press .banner:before{background-size:cover,cover,cover;background-position:center,center,center 44%}
+.collection .subnav [aria-current]{color:var(--navy);text-decoration:underline;text-underline-offset:.42rem;text-decoration-thickness:2px}
+.collection .section{padding-top:clamp(2.1rem,3vw,3.5rem)}
+.collection .talk h2{font-size:clamp(1.5rem,1.95vw,1.95rem);line-height:1.19;text-wrap:pretty}
+.collection .talk h2 a:hover{text-decoration:underline;text-underline-offset:.17em;text-decoration-thickness:1px}
+.collection .talk:last-of-type{border-bottom:1px solid var(--line)}
+.collection .talk-links a{white-space:normal}
+.collection .talk-links{row-gap:.7rem}
+.collection .talk-links .link{line-height:1.4}
+.collection [data-more]{margin-top:1.8rem}
+.collection .talk-links:empty{display:none}
+.collection .talk>div{min-width:0;overflow-wrap:anywhere}
+.press .talk{grid-template-columns:23% 1fr 10%}
+.press .date strong{display:block;color:var(--blue);font-weight:600}
+.press .date span{display:block;margin-top:.24rem;font-size:.92rem}
+.press .talk h2{font-size:clamp(1.38rem,1.82vw,1.78rem)}
+@media(max-width:1220px){.collection .tools>div{align-items:stretch;flex-direction:column}.collection .search{width:100%}}
+@media(max-width:760px){
+ .collection .banner{padding-block:7.65rem 2.45rem}
+ .earlier-talks .banner:before{opacity:.32;background-position:center,center,center 25%}
+ .collection .subnav .wrap{gap:.7rem 1.1rem;padding-block:1.1rem}
+ .collection .subnav a{font-size:.89rem}
+ .collection .talk{grid-template-columns:1fr;padding-block:1.45rem}
+ .collection .talk h2{font-size:1.5rem}
+ .collection .filters{gap:.4rem}
+ .collection .filters button{font-size:.9rem;padding:.48rem .7rem}
+ .press .date span,.press .date strong{display:inline}
+ .press .date span:before{content:" · "}
+}
